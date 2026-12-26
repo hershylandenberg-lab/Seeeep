@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101827"><title>Restore Sleep history</title><style>body{background:#101827;color:#f5f7ff;font:17px system-ui;margin:0;padding:30px 20px}main{max-width:420px;margin:auto}h1{font-size:28px}p{line-height:1.5}input,button,a{font:inherit;box-sizing:border-box;width:100%;padding:14px;border-radius:12px}input{background:#1b283c;color:white;border:1px solid #657b98}button,a{display:block;margin-top:12px;background:#b5c9ff;color:#101827;font-weight:650;text-align:center;border:0;text-decoration:none}[hidden]{display:none!important}#status{white-space:pre-wrap}#success{color:#a4d78a}</style><main><h1>☾ Restore Sleep history</h1><p id="status" role="status">Checking your private recovery link…</p><form id="form" hidden><label for="secret">Private recovery key</label><input id="secret" autocomplete="off" autocapitalize="off" spellcheck="false" required><button>Restore history</button></form><div id="success" hidden><p id="summary"></p><a href="./?calendar=1">Open Sleep calendar</a></div><p>Your notes are decrypted and saved on this device only.</p></main><script>
+'use strict';
+const CIPHER='eCoMuNU43a0H66x1xtD6udVg6ABXSUv1RbyIzOCZvPPjNwDmUHt2DRdq3UKBlv2UN_GwS8YBLM6VhJCgetOwa51o9ZU9RCsygdumtgEXGPaJV9FG1HZ_DjbDQh7FojKvjTcsBdmdI49v3TGA2BltOMTJ9c_B8pOokkc1TBATlQ_Fz2y_ZSy_13A0rRCqyf0Agu3iS8VI0wWZlfdwfmLPq0I13C6BYaKef9flZ2EKm2xm9cLdfq3O3XLrO3QT_Jp2ur9vlxBUskQi6vsRXDR-_99F1X7HB4NPHd9zJqySOTTimFwJccfPtI-w-g1FDATnmBVvA5bmWcKORGwjaNyoIr3XCOHeG6P_otlAgccbPjBn8GeEjSn4oO9QgJPuG8Ffwj35YGyNf2ypitJDcnQnm3qQ-9nRtIXIJb-d2n7olFqFfHTaZYtCnuGnZ0v7La_TCpz9TFxzJ59LJbtisvnp0vlNoraawpyvRef1urVEAOXPp6yyrrgXI16a4P-W8AzOkHr2UWCR0wjjjov1Kp9sq721VuCiCStsr4L06h8JtSUKcEaByi4KU7Y-WHbziAmpBDCsUngGXab1zsO4JzrvU3vFBZ07FSP59Qj6G88ouSOHxP28Go6dCU1do1Lr8WM7zlUkptVlO2BC3FTGgO_9JxEnTfI4Rva0-Jb_CmdkRUjxC4lJuwlOMuk81YDZRHMmaHuzdrcktNxXc8YDFewA85P5NpQuj2NlWhQlE4i8p8JCtTpdxzSNilWwwIx7LPgpERHPFAxUVah3CtucMPN7JM-CB_4m_IIYGtnbVVt8Pv7KEdhJ0EAI48qh-RpNMli_BT7z-gbt-wVdFtrDoFccaEY1S9x5EUGaX5m9zW-5N1Y-20JFLfVox9P4vbBFMdvayI4LxQIhp4CnioA0ga345S0TYHBKYmro_Hr8Ds6JtxuUBA_xUt0Qho4cf3AT67dQK5dOQcNdqYdZiwL3n6pfRbKpP3GO-K2eooP7VKNnP1UrUZyVYAkhsccATzrSPr1JMOLjVRfDNT6M9D4O66axeZQqhOob3auH8rGVgY4AXstAOvQHW06LX5qQVE1EqEHXHdAxO-iYOpgZvcW7IKZ8GNrmb6CD1QK1qo2jZRNrfCdbWwM-x_5XsxbvNjBvxVU5s-4O4DbUuW8udJn2PdlCPppxBI1S1FC4g4_PQr1TTL47lNdY5HRiUublLUxFLq4Vp5zEzyAzrZ7CLpYVXH2k9bQ03kicoFLtiIikIDyt-EkB8BuXWrGhp2TmCXizWYtlCiu488FzSK1EfcmBa4pM-zWQuI2qUXSiMY5l9bXBwmV_tddTFmo653XvaISKfcapT3-quwWC0zpgT0-tIKmWuDkhbFEwVkStPh0zdl2tpZvypewV8FW5ixFdWySI-hsKZsOKdoI5NXSko7LHXoZxBBmkdzcVMTWwQY67oq5l9s0aZeWloBsFK2ua1jdYrs7RV2C_mzvEylKWkdOmu5HafWYqCtdIr1z7-xm1rgfWb6H0GE_K2ZW7g1_4TFFqEtXoYgOIqfaMI98sKVQCHpyTaQg-pq3lV-NERp5fnFlILoyPwJ9zx71e5MF8pO1plpP1hzppxoDvY74VC5AWFv9tmqjELMjArP-1XVruTdqY940Hyx7VDxwgSTR8XkyvUethgPPxRGu1CSlXskGQefD3bEqoWS6VSO3i6auVy1_k_JXB956qDL3Q96CQ0euAFEAlwfp_7gpB1qjbZ1MvhhxAHQ7N_R1xAFVIscxgOWi0tSSqWsfysjmIIA8sXB-Iu-lrN-3KRfu_wF8Ocz8u0koX6l2mtxdESDLPQm0aR7PXytBfZZlSm-VjdIuynYs_A4OkuGQXHqiF7eecX1y4aYwV4BGlQi8307TCE-LfQ02TKfyCopNa7Z1jvOpNvfBDtf-7r-dqEeOZTv9WGYuaSETp5b7CTP6OddIrJAG20Vdjqht4kdvwbcGshQsE', NONCE='PHpZWIzkmonJo7rP';
+const $=id=>document.getElementById(id);
+const decode=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
+let busy=false;
+async function restore(secret){
+ if(busy)return;busy=true;$('status').textContent='Restoring history…';$('form').hidden=true;
+ try{
+  const bytes=decode(secret.trim());if(bytes.length!==32)throw new Error('Invalid key');
+  const key=await crypto.subtle.importKey('raw',bytes,{name:'AES-GCM'},false,['decrypt']);
+  const payload=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(NONCE)},key,decode(CIPHER))));
+  const incoming=payload.entries, dates=Object.keys(incoming);
+  if(dates.length!==15||dates.some(k=>!/^\d{4}-\d{2}-\d{2}$/.test(k)||!Number.isInteger(incoming[k].score)||incoming[k].score<1||incoming[k].score>7||incoming[k].scale!==7||typeof incoming[k].notes!=='string'))throw new Error('Invalid history');
+  const storageKey='sleep-rating-v1';const previous=JSON.parse(localStorage.getItem(storageKey)||'{}');
+  if(!previous||typeof previous!=='object'||Array.isArray(previous))throw new Error('Invalid existing history');
+  const merged={...previous};
+  for(const [date,entry] of Object.entries(incoming)){
+   const raw=merged[date];if(raw==null){merged[date]=entry;continue;}
+   const current=typeof raw==='number'?{score:raw,scale:10,notes:''}:raw;
+   const correction=payload.corrections?.[date];
+   const replace=current.score==null||(correction&&current.scale===entry.scale&&current.score===correction.from&&entry.score===correction.to);
+   merged[date]={...current,score:replace?entry.score:current.score,scale:replace?entry.scale:current.scale,notes:typeof current.notes==='string'&&current.notes.trim()?current.notes:entry.notes};
+  }
+  const encoded=JSON.stringify(merged);localStorage.setItem(storageKey,encoded);
+  if(localStorage.getItem(storageKey)!==encoded)throw new Error('Storage verification failed');
+  $('status').textContent='History successfully saved.';$('summary').textContent=dates.length+' dates restored · '+dates.filter(k=>merged[k].notes?.trim()).length+' dates with notes. Your other entries were preserved.';
+  $('success').hidden=false;history.replaceState(null,'',location.pathname+location.search);
+ }catch(e){$('status').textContent='Restore failed: '+(e.name==='OperationError'?'Incorrect recovery key.':e.message);$('form').hidden=false;}
+ finally{busy=false;}
+}
+$('form').addEventListener('submit',e=>{e.preventDefault();restore($('secret').value);});
+const hash=location.hash;if(hash.startsWith('#restore='))restore(hash.slice(9));else{$('status').textContent='Your browser did not receive the private recovery key. Paste it below to restore.';$('form').hidden=false;}
+</script></html>
