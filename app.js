@@ -97,3 +97,5 @@ function recoverFromLink(){
 }
 window.addEventListener('hashchange',recoverFromLink);
 recoverFromLink();
+
+if(new URLSearchParams(location.search).get('calendar')==='1')show('calendar');
